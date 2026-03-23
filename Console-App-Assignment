@@ -1,0 +1,39 @@
+using System; // Import the System namespace so we can use Console and other basic features
+
+// Define a class named MathOperations
+class MathOperations
+{
+    // Create a void method that takes two integers as parameters
+    public void PerformOperation(int firstNumber, int secondNumber)
+    {
+        // Perform a math operation on the first integer (for example, multiply it by 2)
+        int result = firstNumber * 2;
+
+        // Display the result of the math operation
+        Console.WriteLine("Result of math operation on first number: " + result);
+
+        // Display the second integer to the screen
+        Console.WriteLine("Second number is: " + secondNumber);
+    }
+}
+
+// Main program class
+class Program
+{
+    // Entry point of the console application
+    static void Main(string[] args)
+    {
+        // Instantiate (create an object of) the MathOperations class
+        MathOperations mathOps = new MathOperations();
+
+        // Call the method using positional parameters (order matters)
+        mathOps.PerformOperation(5, 10);
+
+        // Call the method using named parameters (order does NOT matter)
+        mathOps.PerformOperation(firstNumber: 7, secondNumber: 20);
+
+        // Pause the console so the user can see the output before it closes
+        Console.WriteLine("Press any key to exit...");
+        Console.ReadKey();
+    }
+}
